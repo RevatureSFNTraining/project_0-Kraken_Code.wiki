@@ -13,3 +13,5 @@ Charles - Working on ERD/trailhead. No issues to report.
 Colin - Finished ERD, working on implementation. No issues to report.
 
 Ethan - Completed ERD/Data model. Expect to finish security section later today. No issues to report.
+
+***
