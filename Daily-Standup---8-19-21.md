@@ -1,3 +1,5 @@
+08/19/2021
+
 Camron - Completed ERD, implementing in salesforce. No issues to report. 
 
 Christopher - Completed ERD, implementing in salesforce. Issue with implementing relationships / junction objects.
@@ -15,3 +17,20 @@ Colin - Finished ERD, working on implementation. No issues to report.
 Ethan - Completed ERD/Data model. Expect to finish security section later today. No issues to report.
 
 ***
+08/20/2021
+
+Camron - Completed implementation into Salesforce, working on completing security today and touching on UI soon.
+
+Charles - Spent time on updating ERD, Starting implementation of the ERD today.
+
+Chris - Finished ERD, Completed implementation, started work on security profiles and aims to start work on UI by end of the day.
+
+Veselin - Restarted ERD and completed it, began implementation of objects and relations in Salesforce. Aims to have implemented by the end of the day.
+
+Matthew - Finished ERD, completing implementation to Salesforce today.
+
+Tyler - Working on finishing touches on implementation, now working on implementing security.
+
+Ethan - Most of security has been completed, completed roles and sharing through roles, has completed most of the levels in security. Plans to finish up security.
+
+Colin - Completed implementation of ERD in Salesforce, will begin on security today.
