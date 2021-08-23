@@ -39,3 +39,7 @@ Tyler - Working on finishing touches on implementation, now working on implement
 Ethan - Most of security has been completed, completed roles and sharing through roles, has completed most of the levels in security. Plans to finish up security.
 
 Colin - Completed implementation of ERD in Salesforce, will begin on security today.
+
+8/23/21
+
+Basically, Most of the team members are doing great. There is no big issue so far. The only issue might be with Charles who spent most his time working with ERD. Therefore, he is planning to catch up this week.
