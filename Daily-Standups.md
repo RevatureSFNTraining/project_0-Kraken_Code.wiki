@@ -44,3 +44,6 @@ Colin - Completed implementation of ERD in Salesforce, will begin on security to
 8/23/21
 
 Basically, Most of the team members are doing great. There is no big issue so far. The only issue might be with Charles who spent most his time working with ERD. Therefore, he is planning to catch up this week.
+
+***
+8/24/2021
