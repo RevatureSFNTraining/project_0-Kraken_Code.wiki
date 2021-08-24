@@ -47,3 +47,22 @@ Basically, Most of the team members are doing great. There is no big issue so fa
 
 ***
 8/24/2021
+
+Ethan - Working on trailhead. Almost at super badge. Project done.
+
+Tyler - Created extra junction object for project. May add record type. Working on trailhead.
+
+Camron - Studying and working toward super badge. Project done.
+
+Matthew - Working on trailhead. Touching up on project and studying.
+
+Veselin - Working on project. Finishing up UI. Studying for QC.
+
+Colin - Working on trailhead. Project pretty much done.
+
+Charles - Finished ERD. Working on trailhead. Updated kanban.
+
+Chris - Finishing up UI. Studied for QC and worked on trailhead for git.
+
+
+***
