@@ -66,7 +66,7 @@ Chris - Finishing up UI. Studied for QC and worked on trailhead for git.
 
 
 ***
-08/25/2021
+8/25/2021
 
 Ethan - Mostly doing trailhead, has setup and integrated Github with Salesforce.
 
@@ -83,3 +83,6 @@ Matthew - Mostly doing Trailheads, will be finishing up first part of P0 today.
 Charles - Will be working more on moving forward on P0 part 1 and will be starting on Trailhead. Completed ERD, needs help implementing P0 in order to catch up.
 
 Colin - Working on Trailhead and studying lecture notes on Apex.
+
+***
+8/25/2021
