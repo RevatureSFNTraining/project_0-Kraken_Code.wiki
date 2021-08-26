@@ -88,21 +88,21 @@ Colin - Working on Trailhead and studying lecture notes on Apex.
 ***
 8/26/2021
 
-Ethan - 
+Ethan - Mostly organizing notes, reading notes on Revature Pro
 
-Tyler -
+Tyler - Fixed most of part 1 of P0 and now focusing on Trailhead.
 
-Camron - 
+Camron - Focusing on completing Trailhead badges.
 
-Veselin - 
+Veselin - Working on trailhead and also adding some stuffs on P0.
 
-Chris - 
+Chris - Working on Trailhead and working on visual studio. 
 
-Matthew -
+Matthew - Mostly doing Trailheads, almost finished Part 1 of P0.
 
-Charles -
+Charles - working on P0 part 1 . he almost finish implementing data model. He's also working on Trailhead. 
 
-Colin - 
+Colin - Working on Trailhead and studying lecture notes .
 
 
 ***
