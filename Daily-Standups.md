@@ -85,4 +85,20 @@ Charles - Will be working more on moving forward on P0 part 1 and will be starti
 Colin - Working on Trailhead and studying lecture notes on Apex.
 
 ***
-8/25/2021
+8/26/2021
+
+Ethan - 
+
+Tyler -
+
+Camron - 
+
+Veselin - 
+
+Chris - 
+
+Matthew -
+
+Charles -
+
+Colin - 
