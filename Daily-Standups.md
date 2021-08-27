@@ -107,3 +107,19 @@ Colin - Working on Trailhead and studying lecture notes .
 
 ***
 8/27/2021
+
+Ethan - Studying, finished his first Trigger, Thinking for ideas for the rest of them
+
+Charles - Finished Data Model, Security. Planning finishing UI today. Has been working on TrailHead
+
+Colin - Has been studyind for Triggers, working on TrailHead
+
+Veselin - Studying for VSC connecting with Org, working on TrailHead
+
+Chris - Studying Apex, planning on working on TrailHead
+
+Matthew - Has been working on TrailHead, Studying all the new material
+
+Tyler - Has been working with the members of the squad helping them out how to finish the project. Planning which objects to use for Triggers
+
+Camron - Studying Appex material, has been working on Challenges, Triggers, helping out other members of the squad
