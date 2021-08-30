@@ -1,25 +1,101 @@
-08/18/2021
+8/30/2021
 
-For today, we have discussed about our project0. Basically, we talked about ERD. we had a plan to help each other during lunch time. Thus, we expect everybody to finish ERD today. But in general, we are doing fine. The next step will be to focus on trail head.
+Ethan - Triggers and handler classes implemented. Working on unit tests however is struggling on implementing these tests.
+
+Chris - Working on Apex trigger trailhead. Running into issues with non-writable fields. Will work on custom triggers and testing soon.
+
+Matthew - Mostly worked on trailheads and studying. Has implemented one trigger. Aims to implement other two then begin on testing.
+
+Charles - Worked on studying for exam and QC. Has started working on implementing a trigger. Plans to work on it more after the exam
+
+Colin - One trigger implemented as well the test for that trigger. Has spent other time preparing for QC and test.
+
+Veselin - Working on triggers and has not finished them yet. Has also been studying for the exam. Running into trouble inserting detail records on a master-detail field.
+
+Camron - 2 triggers implemented. 3rd just needs to be implemented. Aims to complete triggers and start testing today.
+
+Tyler - Implemented all triggers and has one test out of the 12 completed. Will continue work on testing.
 
 ***
-08/19/2021
+8/27/2021
 
-Camron - Completed ERD, implementing in salesforce. No issues to report. 
+Ethan - Studying, finished his first Trigger, Thinking for ideas for the rest of them
 
-Christopher - Completed ERD, implementing in salesforce. Issue with implementing relationships / junction objects.
+Charles - Finished Data Model, Security. Planning finishing UI today. Has been working on TrailHead
 
-Veselin - Worked on trailhead. Working on ERD. No issues to report.
+Colin - Has been studyind for Triggers, working on TrailHead
 
-Tyler - ERD complete, implementing in salesforce. Creating formula for creating subscriptions. 
+Veselin - Studying for VSC connecting with Org, working on TrailHead
 
-Mathew - Worked on trailhead, finishing ERD, then working on implementation. No issues to report.
+Chris - Studying Apex, planning on working on TrailHead
 
-Charles - Working on ERD/trailhead. No issues to report.
+Matthew - Has been working on TrailHead, Studying all the new material
 
-Colin - Finished ERD, working on implementation. No issues to report.
+Tyler - Has been working with the members of the squad helping them out how to finish the project. Planning which objects to use for Triggers
 
-Ethan - Completed ERD/Data model. Expect to finish security section later today. No issues to report.
+Camron - Studying Apex material, has been working on Challenges, Triggers, helping out other members of the squad
+
+***
+8/26/2021
+
+Ethan - Mostly organizing notes, reading notes on Revature Pro
+
+Tyler - Fixed most of part 1 of P0 and now focusing on Trailhead.
+
+Camron - Focusing on completing Trailhead badges.
+
+Veselin - Working on trailhead and also adding some stuffs on P0.
+
+Chris - Working on Trailhead and working on visual studio. 
+
+Matthew - Mostly doing Trailheads, almost finished Part 1 of P0.
+
+Charles - working on P0 part 1 . he almost finish implementing data model. He's also working on Trailhead. 
+
+Colin - Working on Trailhead and studying lecture notes .
+
+***
+8/25/2021
+
+Ethan - Mostly doing trailhead, has setup and integrated Github with Salesforce.
+
+Tyler - Fixed most of part 1 of P0 and now focusing on Trailhead.
+
+Camron - Focusing on completing Trailhead badges.
+
+Veselin - Created a new profile and finished up part 1 of P0, will move onto new things soon
+
+Chris - Completed P0 part 1, started Trailhead for Github. Stuck on committing after editing README file
+
+Matthew - Mostly doing Trailheads, will be finishing up first part of P0 today.
+
+Charles - Will be working more on moving forward on P0 part 1 and will be starting on Trailhead. Completed ERD, needs help implementing P0 in order to catch up.
+
+Colin - Working on Trailhead and studying lecture notes on Apex.
+
+***
+8/24/2021
+
+Ethan - Working on trailhead. Almost at super badge. Project done.
+
+Tyler - Created extra junction object for project. May add record type. Working on trailhead.
+
+Camron - Studying and working toward super badge. Project done.
+
+Matthew - Working on trailhead. Touching up on project and studying.
+
+Veselin - Working on project. Finishing up UI. Studying for QC.
+
+Colin - Working on trailhead. Project pretty much done.
+
+Charles - Finished ERD. Working on trailhead. Updated kanban.
+
+Chris - Finishing up UI. Studied for QC and worked on trailhead for git.
+
+***
+8/23/21
+
+Basically, Most of the team members are doing great. There is no big issue so far. The only issue might be with Charles who spent most his time working with ERD. Therefore, he is planning to catch up this week.
 
 ***
 08/20/2021
@@ -41,104 +117,25 @@ Ethan - Most of security has been completed, completed roles and sharing through
 Colin - Completed implementation of ERD in Salesforce, will begin on security today.
 
 ***
-8/23/21
+08/19/2021
 
-Basically, Most of the team members are doing great. There is no big issue so far. The only issue might be with Charles who spent most his time working with ERD. Therefore, he is planning to catch up this week.
+Camron - Completed ERD, implementing in salesforce. No issues to report. 
 
-***
-8/24/2021
+Christopher - Completed ERD, implementing in salesforce. Issue with implementing relationships / junction objects.
 
-Ethan - Working on trailhead. Almost at super badge. Project done.
+Veselin - Worked on trailhead. Working on ERD. No issues to report.
 
-Tyler - Created extra junction object for project. May add record type. Working on trailhead.
+Tyler - ERD complete, implementing in salesforce. Creating formula for creating subscriptions. 
 
-Camron - Studying and working toward super badge. Project done.
+Mathew - Worked on trailhead, finishing ERD, then working on implementation. No issues to report.
 
-Matthew - Working on trailhead. Touching up on project and studying.
+Charles - Working on ERD/trailhead. No issues to report.
 
-Veselin - Working on project. Finishing up UI. Studying for QC.
+Colin - Finished ERD, working on implementation. No issues to report.
 
-Colin - Working on trailhead. Project pretty much done.
-
-Charles - Finished ERD. Working on trailhead. Updated kanban.
-
-Chris - Finishing up UI. Studied for QC and worked on trailhead for git.
-
+Ethan - Completed ERD/Data model. Expect to finish security section later today. No issues to report.
 
 ***
-8/25/2021
+08/18/2021
 
-Ethan - Mostly doing trailhead, has setup and integrated Github with Salesforce.
-
-Tyler - Fixed most of part 1 of P0 and now focusing on Trailhead.
-
-Camron - Focusing on completing Trailhead badges.
-
-Veselin - Created a new profile and finished up part 1 of P0, will move onto new things soon
-
-Chris - Completed P0 part 1, started Trailhead for Github. Stuck on committing after editing README file
-
-Matthew - Mostly doing Trailheads, will be finishing up first part of P0 today.
-
-Charles - Will be working more on moving forward on P0 part 1 and will be starting on Trailhead. Completed ERD, needs help implementing P0 in order to catch up.
-
-Colin - Working on Trailhead and studying lecture notes on Apex.
-
-
-***
-8/26/2021
-
-Ethan - Mostly organizing notes, reading notes on Revature Pro
-
-Tyler - Fixed most of part 1 of P0 and now focusing on Trailhead.
-
-Camron - Focusing on completing Trailhead badges.
-
-Veselin - Working on trailhead and also adding some stuffs on P0.
-
-Chris - Working on Trailhead and working on visual studio. 
-
-Matthew - Mostly doing Trailheads, almost finished Part 1 of P0.
-
-Charles - working on P0 part 1 . he almost finish implementing data model. He's also working on Trailhead. 
-
-Colin - Working on Trailhead and studying lecture notes .
-
-
-***
-8/27/2021
-
-Ethan - Studying, finished his first Trigger, Thinking for ideas for the rest of them
-
-Charles - Finished Data Model, Security. Planning finishing UI today. Has been working on TrailHead
-
-Colin - Has been studyind for Triggers, working on TrailHead
-
-Veselin - Studying for VSC connecting with Org, working on TrailHead
-
-Chris - Studying Apex, planning on working on TrailHead
-
-Matthew - Has been working on TrailHead, Studying all the new material
-
-Tyler - Has been working with the members of the squad helping them out how to finish the project. Planning which objects to use for Triggers
-
-Camron - Studying Appex material, has been working on Challenges, Triggers, helping out other members of the squad
-
-***
-8/30/2021
-
-Ethan - Triggers and handler classes implemented. Working on unit tests however is struggling on implementing these tests.
-
-Chris - Working on Apex trigger trailhead. Running into issues with non-writable fields. Will work on custom triggers and testing soon.
-
-Matthew - Mostly worked on trailheads and studying. Has implemented one trigger. Aims to implement other two then begin on testing.
-
-Charles - Worked on studying for exam and QC. Has started working on implementing a trigger. Plans to work on it more after the exam
-
-Colin - One trigger implemented as well the test for that trigger. Has spent other time preparing for QC and test.
-
-Veselin - Working on triggers and has not finished them yet. Has also been studying for the exam. Running into trouble inserting detail records on a master-detail field.
-
-Camron - 2 triggers implemented. 3rd just needs to be implemented. Aims to complete triggers and start testing today.
-
-Tyler - Implemented all triggers and has one test out of the 12 completed. Will continue work on testing.
+For today, we have discussed about our project0. Basically, we talked about ERD. we had a plan to help each other during lunch time. Thus, we expect everybody to finish ERD today. But in general, we are doing fine. The next step will be to focus on trail head.
