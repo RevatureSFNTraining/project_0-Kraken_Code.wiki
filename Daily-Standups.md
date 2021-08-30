@@ -123,3 +123,22 @@ Matthew - Has been working on TrailHead, Studying all the new material
 Tyler - Has been working with the members of the squad helping them out how to finish the project. Planning which objects to use for Triggers
 
 Camron - Studying Appex material, has been working on Challenges, Triggers, helping out other members of the squad
+
+***
+8/30/2021
+
+Ethan - Triggers and handler classes implemented. Working on unit tests however is struggling on implementing these tests.
+
+Chris - Working on Apex trigger trailhead. Running into issues with non-writable fields. Will work on custom triggers and testing soon.
+
+Matthew - Mostly worked on trailheads and studying. Has implemented one trigger. Aims to implement other two then begin on testing.
+
+Charles - Worked on studying for exam and QC. Has started working on implementing a trigger. Plans to work on it more after the exam
+
+Colin - One trigger implemented as well the test for that trigger. Has spent other time preparing for QC and test.
+
+Veselin - Working on triggers and has not finished them yet. Has also been studying for the exam. Running into trouble inserting detail records on a master-detail field.
+
+Camron - 2 triggers implemented. 3rd just needs to be implemented. Aims to complete triggers and start testing today.
+
+Tyler - Implemented all triggers and has one test out of the 12 completed. Will continue work on testing.
