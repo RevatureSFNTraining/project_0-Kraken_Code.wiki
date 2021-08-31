@@ -14,7 +14,7 @@ Veselin - Triggers and studied for QC.
 
 Chris - Studied for QC. Will start today on triggers.
 
-Tyler - Studied for QC. Tried to work on testing. Did some trailheads.
+Tyler - Studied for QC. Worked on testing. Did some trailheads.
 
 ***
 
