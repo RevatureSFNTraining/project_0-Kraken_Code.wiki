@@ -1,3 +1,21 @@
+8/31/2021
+
+Camron - Started testing. Worked on trailheads. Studied for QC.
+
+Ethan - Studied for QC.
+
+Colin - Triggers and testing. Studied for QC.
+
+Matthew - Trigger and Studied for QC.
+
+Charles - Working on triggers and studied for QC.
+
+Veselin - Triggers and studied for QC.
+
+Chris - Studied for QC. Will start today on triggers.
+
+***
+
 8/30/2021
 
 Ethan - Triggers and handler classes implemented. Working on unit tests however is struggling on implementing these tests.
