@@ -16,6 +16,8 @@ Colin - Done with triggers and tests
 
 Veselin - Has been working on tests, planning finish them by lunch
 
+Tyler - Has completed 9 / 12 required tests. Having difficulty with Negative Tests
+
 ***
 
 8/31/2021
