@@ -1,3 +1,21 @@
+***
+
+9/01/2021
+
+Ethan - All of the stuff done, Looking for full coverage. Proud of 1 of them
+
+Camron - All of the test completed 100%
+
+Chris - Created 1 Trigger + All tests for it. Worked well
+
+Charles - Has been working on triggers, implementing VSC, had some troubles with Dev Console in Salesforce
+
+Matthew - All of his Triggers done, still working on test
+
+Colin - Done with triggers and tests
+
+Veselin - Has been working on tests, planning finish them by lunch
+
 8/31/2021
 
 Camron - Started testing. Worked on trailheads. Studied for QC.
