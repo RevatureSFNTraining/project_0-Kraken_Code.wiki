@@ -16,6 +16,8 @@ Colin - Done with triggers and tests
 
 Veselin - Has been working on tests, planning finish them by lunch
 
+***
+
 8/31/2021
 
 Camron - Started testing. Worked on trailheads. Studied for QC.
