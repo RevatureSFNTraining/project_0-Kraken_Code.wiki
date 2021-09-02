@@ -1,5 +1,23 @@
 ***
 
+9/02/2021
+
+Ethan - 2/5 of part 3 done. hopefully done this evening. 
+
+Camron - finished 4/5 of process automation, then just presentation.
+
+Chris - 1 trigger 1 test working; also starting part 3. issues with triggers/testing.
+
+Matthew - Trailhead work for process automation.
+
+Colin - Trailheads for business logic. Formulating ideas for part 3. 
+
+Veselin - Trailhead work for process automation.
+
+Tyler - 4/5 done with process automation. Then just presentation work. 
+
+***
+
 9/01/2021
 
 Ethan - All of the stuff done, Looking for full coverage. Proud of 1 of them
