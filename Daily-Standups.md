@@ -1,3 +1,21 @@
+
+
+9/03/2021
+
+Ethan - Everything in part 3 done except one flow. Other flow is simple.
+
+Veselin - Working on Trailheads.
+
+Camryn - Done with implementation of part 3 and started presentation.
+
+Matthew - Doing trailheads, got validation rules and approval done.
+
+Chris - Finished triggers and tests properly, getting started on part 3 proper.
+
+Colin - Been working on validation rules and doing trailheads.
+
+Tyler - Finished everything for part 3, getting started on presentation.
+
 ***
 
 9/02/2021
