@@ -13,6 +13,7 @@ Tyler - studying for test / QC. Finished p0/presentation, practicing presentatio
 Colin - finished with p0, working on presentation, studying
 
 Ethan - everything done with p0/presentation. Working on trailheads
+***
 
 9/03/2021
 
