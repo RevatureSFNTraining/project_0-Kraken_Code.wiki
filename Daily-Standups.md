@@ -1,4 +1,18 @@
+9/7/2021
 
+Camron - finished with part 3 and presentation. Studying, needs to start practicing presentation.
+
+Chris - done with flows & v rules, finishing up part 3 of p0
+
+Matthew - studying, done with most of part 3. Needs 1 more flow and presentation.
+
+Veselin - studying for exam, working on finishing project / presentation. Almost done!
+
+Tyler - studying for test / QC. Finished p0/presentation, practicing presentation.
+
+Colin - finished with p0, working on presentation, studying
+
+Ethan - everything done with p0/presentation. Working on trailheads
 
 9/03/2021
 
