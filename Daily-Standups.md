@@ -1,3 +1,18 @@
+9/8/2021
+
+Chris - Completing last parts of presentation and practicing presenting
+
+Veselin - Completing last parts of presentation and practicing presenting
+
+Matthew - Completing last parts of presentation and practicing presenting
+
+Tyler - Practicing Presenting
+
+Camron - Practicing Presenting
+
+Colin - Practicing Presenting
+***
+
 9/7/2021
 
 Camron - finished with part 3 and presentation. Studying, needs to start practicing presentation.
