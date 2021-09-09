@@ -1,3 +1,20 @@
+09/09/2021
+
+Chris - ready to present! And fixed some finishing touches
+
+Cam - refreshing CSS and HTML
+
+Ethan - HAD A BABY! Excited to present
+
+Matthew - has been working on Trailheads
+
+Veselin - has been working on Trailheads
+
+Colin - has been working on Trailheads
+
+Ty - has been researching / practicing HTML and CSS
+
+***
 9/8/2021
 
 Chris - Completing last parts of presentation and practicing presenting
